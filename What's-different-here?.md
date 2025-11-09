@@ -9,8 +9,8 @@ When additional atoms are added, 3 new UI elements appear in the atom panel, 2 b
 
 The order the atoms appear in is the same as the order they are loaded in via the `QApi.AddAtomType()` method. The actual atom selected is determined by the atom type's ID, so it is important that you keep this unique.
 
-## Triplex tangent
-Despite your ability to make a triplex bond between any cardinal on the engine, the editor only permits fire-fire triplexes, with the increasing amount of mods that allow triplex bonds to be created across more elements (currently 3 mods) totaling in 351 pairs of atoms, including fire-fire, it seems reasonable to lift that restriction.
+## Triplex Bonds
+Despite your ability to make a triplex bond between any cardinal on the engine, the editor only permits fire-fire triplexes, with the increasing amount of mods that allow triplex bonds to be created across more elements (currently 3 mods) totaling in 435 pairs of atoms, including fire-fire, it seems reasonable to lift that restriction.
 
 An unfortunate side effect you might experience is puzzles and solutions desyncing, where changing the puzzle doesn't affect the solutions it's linked to, at this time I don't have a good idea of what's happening. Even disabling OneDrive is not fixing this issue. When this happens, renaming a solution, the naming it back appears to resync it.
 
