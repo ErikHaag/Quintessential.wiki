@@ -1,5 +1,6 @@
 # Loading order
 Mods were loading in a peculiar order, and the code responsible was filled with errors and bad assumptions. The current version only loads mods when the mod has no other dependencies to load. While it still is not perfect, it behaves much more reasonably.
+
 # Molecule editor
 ## Atom selection panel
 Atoms used to go along a column straight down to the right of the vanilla atoms, that was fine if you only had 5 modded atoms to place, but if you had more, then some of the atoms couldn't be interacted with at all! The solution was to use the same technology books use to have more words in them without needing to be rolled up: pages.
@@ -8,7 +9,11 @@ When additional atoms are added, 3 new UI elements appear in the atom panel, 2 b
 
 The order the atoms appear in is the same as the order they are loaded in via the `QApi.AddAtomType()` method. The actual atom selected is determined by the atom type's ID, so it is important that you keep this unique.
 
-## Molecule Editor
+## Triplex tangent
 Despite your ability to make a triplex bond between any cardinal on the engine, the editor only permits fire-fire triplexes, with the increasing amount of mods that allow triplex bonds to be created across more elements (currently 3 mods) totaling in 351 pairs of atoms, including fire-fire, it seems reasonable to lift that restriction.
 
 An unfortunate side effect you might experience is puzzles and solutions desyncing, where changing the puzzle doesn't affect the solutions it's linked to, at this time I don't have a good idea of what's happening. Even disabling OneDrive is not fixing this issue. When this happens, renaming a solution, the naming it back appears to resync it.
+
+# Puzzle editor (upcoming, 0.5.4)
+## Display Puzzle IDs
+Opus Magnum uses a random sequence of digits to prevent puzzles from being accidently overwritten, and it can be hard to determine what file a specific puzzle is written to. Well wonder no longer, holding the shift key will replace the puzzle's name in the list with the filename it is written to.
