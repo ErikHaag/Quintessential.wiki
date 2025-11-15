@@ -17,3 +17,7 @@ An unfortunate side effect you might experience is puzzles and solutions desynci
 # Puzzle editor (upcoming, 0.5.4)
 ## Display Puzzle IDs
 Opus Magnum uses a random sequence of digits to prevent puzzles from being accidently overwritten, and it can be hard to determine what file a specific puzzle is written to. Well wonder no longer, holding the shift key will replace the puzzle's name in the list with the filename it is written to.
+
+#  Solution editor
+## Better handle placement
+The handle on a molecule or glyph is placed on the furthest, rightmost, axis-aligned hex of the shape. This works great until you have disjoint parts, in which case the game crashes. Using some fancy mathematics, the handle is placed inline with the furthest right most hex instead, but only if the vanilla handle fails. Even if that too, fails, a fixed handle 1 unit to the right is there to prevent a crash.
