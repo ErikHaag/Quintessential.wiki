@@ -12,8 +12,6 @@ The order the atoms appear in is the same as the order they are loaded in via th
 ## Triplex Bonds
 Despite your ability to make a triplex bond between any cardinal on the engine, the editor only permits fire-fire triplexes, with the increasing amount of mods that allow triplex bonds to be created across more elements (currently 3 mods) totaling in 435 pairs of atoms, including fire-fire, it seems reasonable to lift that restriction.
 
-An unfortunate side effect you might experience is puzzles and solutions desyncing, where changing the puzzle doesn't affect the solutions it's linked to, at this time I don't have a good idea of what's happening. Even disabling OneDrive is not fixing this issue. When this happens, renaming a solution, the naming it back appears to resync it.
-
 # Puzzle editor
 ## Display Puzzle IDs and hash
 Opus Magnum uses a random sequence of digits to prevent puzzles from being accidently overwritten, and it can be hard to determine what file a specific puzzle is written to. Well wonder no longer, holding the shift key will replace the puzzle's name in the list with the filename it is written to. It also shows the hash, which is used in the save.dat file.
