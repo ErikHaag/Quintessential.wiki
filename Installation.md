@@ -1,5 +1,7 @@
 [If you do not have Quintessential installed, please carry out those steps first.](https://github.com/QuintessentialOM/Quintessential/wiki/How-to-mod-the-game)
 
+[After that, find the latest release version of Quintessential here](https://github.com/ErikHaag/Quintessential/releases)
+
 # Windows
 
 Open up file explorer, then navigate to the Opus Magnum Directory, Replace the existing Quintessential.dll with the new one you installed.
