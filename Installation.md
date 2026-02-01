@@ -28,3 +28,13 @@ After you hit enter, you should see the text before the `>` character change, ne
 
 A bunch of text will fly past your screen over the course of a few seconds, if you see the line `done.` hit enter, and close your terminal.
 Open up ModdedLightning.exe that got generated, and enjoy the new features.
+
+# Linux
+
+After you download quintessential.dll, overwrite your new quintessential with the one in the Opus Magnum directory  
+next open your terminal and navigate to the Opus Magnum directory
+
+Bash: `mono OpusMutatum.exe merge`
+
+A bunch of text will fly past your screen over the course of a few seconds, if you see the line `done.` hit enter, and close your terminal.
+Open up ModdedLightning.exe that got generated, and enjoy the new features.
