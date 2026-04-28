@@ -37,4 +37,4 @@ next open your terminal and navigate to the Opus Magnum directory
 Bash: `mono OpusMutatum.exe merge`
 
 A bunch of text will fly past your screen over the course of a few seconds, if you see the line `done.` hit enter, and close your terminal.
-Open up ModdedLightning.exe that got generated, and enjoy the new features.
+Open up ModdedLightning.bin.[processor architecture] that got generated, and enjoy the new features.
