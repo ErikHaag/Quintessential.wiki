@@ -1,6 +1,7 @@
 [If you do not have Quintessential installed, please carry out those steps first.](https://github.com/QuintessentialOM/Quintessential/wiki/How-to-mod-the-game)
 
-Then you can download [the original versions of Quintessential, should you need them](https://github.com/QuintessentialOM/Quintessential/releases) or [the latest release version of Quintessential](https://github.com/ErikHaag/Quintessential/releases)
+Then you can download [the original versions of Quintessential, should you need them](https://github.com/QuintessentialOM/Quintessential/releases)  
+or [the latest release version of Quintessential](https://github.com/ErikHaag/Quintessential/releases)
 
 # Windows
 
